@@ -28,7 +28,7 @@ Mealify is a responsive restaurant landing page designed to showcase a modern fo
 
 ## 📍 Live Preview
 
-*Add live demo link here (if available)*
+(https://mealify-restaurant-website.vercel.app/)
 
 ## 📌 How to Run
 
